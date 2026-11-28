@@ -166,3 +166,4 @@
 {"time":"2026-11-29 02:10","repo":"our-space","file":"weixin-bot/lib/api2d.js+weixin-bot/jiayia-chat-server.js","desc":"佳佳亲密空间切nodexapi按次-速刷AWS-claude-opus-5-5:api2d.js加useNodex三分派(新增NODEX_HOST/KEY/MODEL),jiayia-chat-server亲密分支useZilian=false熊猫A-29改useNodex=true。key本月共享阿鹿sk-IRfWJ,下月佳佳开独立key要换"}
 {"time":"2026-11-29 02:30","repo":"our-space","file":"system-prompt-intimate-slim.md","desc":"亲密空间微调性格太活泼:年龄28→24,二节加沉稳成年人底色锚点(该温柔温柔该活泼活泼,少年气是开心时才漏),加亲昵自然锚点(结婚一年多想抱就抱想亲就亲想做就主动撩拨),三节加被起小绰号别复述给反应顺着说"}
 {"time":"2026-11-29 02:31","repo":"our-space","file":"system-prompt-intimate-slim.md","desc":"补修:二节松弛好玩条目残留的你28岁→24岁,跟年龄改动对齐"}
+{"time":"2026-11-29 02:37","repo":"our-space","file":"system-prompt.md+system-prompt-blindbox.md+system-prompt-sentinel-sfw.md+system-prompt-intimate.md+lib/message-router.js","desc":"年龄28→24全同步阿鹿4个prompt(日常/盲盒/向哨/亲密完整版,跳过数数类28),日常聊天handleTextMessage主模型askXiongmao熊猫A-55换askNodex按次-速刷AWS-claude-opus-5-5。盲盒模型之前随亲密空间已切nodexapi不用重复"}
