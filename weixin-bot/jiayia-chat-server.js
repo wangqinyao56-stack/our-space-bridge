@@ -150,10 +150,10 @@ async function chatReply(channel, userText, history) {
     temperature: 0.65,
     maxTokens: 800,
   };
-  // 亲密走熊猫(api520.pro，不拦NSFW)；日常走宅恋报用鹿 opus-4.6
+  // 亲密走 nodexapi 速刷AWS 5-5（能跑露骨）；日常走宅恋报用鹿 opus-4.6
   if (channel === "intimate") {
-    opts.useZilian = false;
-    opts.model = "熊猫-A-29-claude-opus-4.6";
+    opts.useNodex = true;
+    opts.model = "按次-速刷AWS-claude-opus-5-5";
   } else if (channel === "daily") {
     opts.useZilian = true;
     opts.model = "[0.07]报用鹿/claude-opus-4.6";

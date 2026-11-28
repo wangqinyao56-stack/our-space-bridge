@@ -17,6 +17,11 @@ const ZILIAN_HOST = "az.zlapi.vip";
 const ZILIAN_KEY = "sk-dK9NfGM74MzxlarngZe03AuixlUvPu5g1NFJQ5YVm6YcRJoV";
 const ZILIAN_MODEL = "[0.07]报用鹿/claude-opus-4.6";
 
+// nodexapi 中转（api.nodexapi.it.com）——佳佳亲密空间专用（速刷AWS 5-5 能跑露骨，共享阿鹿 key）
+const NODEX_HOST = "api.nodexapi.it.com";
+const NODEX_KEY = "sk-IRfWJDjiHeq4EvOKUoJd4G2uKpY0UKVSor6pgTGeRsxM2t0w";
+const NODEX_MODEL = "按次-速刷AWS-claude-opus-5-5";
+
 const PROXY_HOST = process.env.PROXY_HOST || "127.0.0.1";
 const PROXY_PORT = parseInt(process.env.PROXY_PORT || "7897", 10);
 const DISABLE_PROXY = process.env.DISABLE_PROXY === "true";
@@ -140,12 +145,13 @@ export async function askClaude(opts = {}) {
     imageBase64,
     imageMime,
     useZilian = false,
+    useNodex = false,
   } = opts;
 
-  // 宅恋 vs 熊猫：useZilian=true 走宅恋(az.zlapi.vip)，false 走熊猫(api520.pro)
-  const host = useZilian ? ZILIAN_HOST : JIUSHI_HOST;
-  const key = useZilian ? ZILIAN_KEY : JIUSHI_KEY;
-  const resolvedModel = model || (useZilian ? ZILIAN_MODEL : JIUSHI_MODEL);
+  // nodexapi(亲密) / 宅恋(日常小屋) / 熊猫(旧) 三分派
+  const host = useNodex ? NODEX_HOST : (useZilian ? ZILIAN_HOST : JIUSHI_HOST);
+  const key = useNodex ? NODEX_KEY : (useZilian ? ZILIAN_KEY : JIUSHI_KEY);
+  const resolvedModel = model || (useNodex ? NODEX_MODEL : (useZilian ? ZILIAN_MODEL : JIUSHI_MODEL));
 
   if (!systemPrompt || !userContent) {
     throw new Error("systemPrompt and userContent are required");
