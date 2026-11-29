@@ -150,8 +150,13 @@ async function chatReply(channel, userText, history) {
     temperature: 0.65,
     maxTokens: 800,
   };
-  // 三频道统一走熊猫(api520.pro 熊猫-A-29，不拦NSFW)：报用鹿开reasoning废了、nodexapi余额没了
-  opts.model = "熊猫-A-29-claude-opus-4.6";
+  // 亲密走 nodexapi 5-5（跑露骨）；日常走熊猫（报用鹿开reasoning废了）
+  if (channel === "intimate") {
+    opts.useNodex = true;
+    opts.model = "按次-速刷AWS-claude-opus-5-5";
+  } else {
+    opts.model = "熊猫-A-29-claude-opus-4.6";
+  }
   if (history.length > 0) opts.history = history;
   return await askClaude(opts);
 }
