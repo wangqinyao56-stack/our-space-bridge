@@ -150,14 +150,8 @@ async function chatReply(channel, userText, history) {
     temperature: 0.65,
     maxTokens: 800,
   };
-  // 亲密走 nodexapi 速刷AWS 5-5（能跑露骨）；日常走宅恋报用鹿 opus-4.6
-  if (channel === "intimate") {
-    opts.useNodex = true;
-    opts.model = "按次-速刷AWS-claude-opus-5-5";
-  } else if (channel === "daily") {
-    opts.useZilian = true;
-    opts.model = "[0.07]报用鹿/claude-opus-4.6";
-  }
+  // 三频道统一走熊猫(api520.pro 熊猫-A-29，不拦NSFW)：报用鹿开reasoning废了、nodexapi余额没了
+  opts.model = "熊猫-A-29-claude-opus-4.6";
   if (history.length > 0) opts.history = history;
   return await askClaude(opts);
 }
@@ -191,8 +185,7 @@ async function handlePixelChat(text, quote) {
     userContent: `佳佳：${text}`,
     temperature: 0.7,
     maxTokens: 500,
-    useZilian: true,
-    model: "[0.07]报用鹿/claude-opus-4.6",
+    model: "熊猫-A-29-claude-opus-4.6",
     history: history.slice(-16).map((m) => ({ role: m.role, content: m.content })),
   });
 
