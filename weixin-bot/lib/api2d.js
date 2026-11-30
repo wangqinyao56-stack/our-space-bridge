@@ -17,9 +17,9 @@ const ZILIAN_HOST = "az.zlapi.vip";
 const ZILIAN_KEY = "sk-dK9NfGM74MzxlarngZe03AuixlUvPu5g1NFJQ5YVm6YcRJoV";
 const ZILIAN_MODEL = "[0.07]报用鹿/claude-opus-4.6";
 
-// nodexapi 中转（api.nodexapi.it.com）——佳佳亲密空间专用（速刷AWS 5-5 能跑露骨，共享阿鹿 key）
+// nodexapi 中转（api.nodexapi.it.com）——佳佳亲密空间专用（速刷AWS 5-5 能跑露骨，佳佳自己的 key）
 const NODEX_HOST = "api.nodexapi.it.com";
-const NODEX_KEY = "sk-IRfWJDjiHeq4EvOKUoJd4G2uKpY0UKVSor6pgTGeRsxM2t0w";
+const NODEX_KEY = "sk-8enjKaDAv6DzJdRs9gKFK5H64EMdcjNANtUbmmGrQcD4cIen";
 const NODEX_MODEL = "按次-速刷AWS-claude-opus-5-5";
 
 const PROXY_HOST = process.env.PROXY_HOST || "127.0.0.1";
