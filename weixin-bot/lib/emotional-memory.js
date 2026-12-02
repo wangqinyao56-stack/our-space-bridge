@@ -38,7 +38,7 @@ const SCORE_FEEL = 50.0;
 const PINNED_CAP = 20;
 
 const EXTRACT_INTERVAL = 15;
-const EXTRACT_MODEL = "熊猫-A-29-claude-opus-4.6"; // 提取/做梦走熊猫（报用鹿开reasoning废了）
+const EXTRACT_MODEL = "按次-deepseek-v4-pro"; // 提取/做梦走佳佳 nodex deepseek（熊猫没钱了）
 
 let memories = [];
 let archive = [];
@@ -244,6 +244,7 @@ export async function runExtraction(historyText = "") {
       model: EXTRACT_MODEL,
       maxTokens: 800,
       temperature: 0.3,
+      useNodex: true,
     });
 
     if (!reply) return null;
@@ -326,6 +327,7 @@ export async function runDream() {
       model: EXTRACT_MODEL,
       maxTokens: 300,
       temperature: 0.2,
+      useNodex: true,
     });
 
     meta.lastDreamCount = meta.messageCount;
