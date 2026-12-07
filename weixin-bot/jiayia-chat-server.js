@@ -153,7 +153,7 @@ async function chatReply(channel, userText, history) {
   // 亲密走 nodexapi 4-6（跑露骨）；日常走熊猫（报用鹿开reasoning废了）
   if (channel === "intimate") {
     opts.useNodex = true;
-    opts.model = "按次-速刷AWS-claude-opus-4-6";
+    opts.model = "按次-特渠-claude-opus-4-6-thinking";
   } else {
     opts.model = "熊猫-A-29-claude-opus-4.6";
   }
