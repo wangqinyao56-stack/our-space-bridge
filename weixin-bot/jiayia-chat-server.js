@@ -150,10 +150,10 @@ async function chatReply(channel, userText, history) {
     temperature: 0.65,
     maxTokens: 800,
   };
-  // 亲密走 nodexapi 5-5（跑露骨）；日常走熊猫（报用鹿开reasoning废了）
+  // 亲密走 nodexapi 4-6（跑露骨）；日常走熊猫（报用鹿开reasoning废了）
   if (channel === "intimate") {
     opts.useNodex = true;
-    opts.model = "按次-速刷AWS-claude-opus-5-5";
+    opts.model = "按次-速刷AWS-claude-opus-4-6";
   } else {
     opts.model = "熊猫-A-29-claude-opus-4.6";
   }
