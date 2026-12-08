@@ -17,10 +17,10 @@ const ZILIAN_HOST = "az.zlapi.vip";
 const ZILIAN_KEY = "sk-dK9NfGM74MzxlarngZe03AuixlUvPu5g1NFJQ5YVm6YcRJoV";
 const ZILIAN_MODEL = "[0.07]报用鹿/claude-opus-4.6";
 
-// nodexapi 中转（api.nodexapi.it.com）——佳佳亲密空间专用（特渠 thinking 4-6 能跑露骨，佳佳自己的 key，temp0.65）
+// nodexapi 中转（api.nodexapi.it.com）——佳佳亲密空间专用（速刷AWS 4-6 能跑露骨，佳佳自己的 key，temp0.65）
 const NODEX_HOST = "api.nodexapi.it.com";
 const NODEX_KEY = "sk-8enjKaDAv6DzJdRs9gKFK5H64EMdcjNANtUbmmGrQcD4cIen";
-const NODEX_MODEL = "按次-特渠-claude-opus-4-6-thinking";
+const NODEX_MODEL = "按次-速刷AWS-claude-opus-4-6";
 
 const PROXY_HOST = process.env.PROXY_HOST || "127.0.0.1";
 const PROXY_PORT = parseInt(process.env.PROXY_PORT || "7897", 10);
